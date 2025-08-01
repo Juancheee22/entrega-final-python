@@ -1,0 +1,4 @@
+{% extends 'base.html' %}
+{% block content %}<h2>Mensajes</h2>
+{% for msg in messages %}<p><strong>{{ msg.sender }}:</strong> {{ msg.content }}</p>{% endfor %}
+{% endblock %}

@@ -1,0 +1,7 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>{{ object.title }}</h2>
+<p>{{ object.subtitle }}</p>
+<img src='{{ object.image.url }}' width='300'>
+<div>{{ object.content|safe }}</div>
+{% endblock %}

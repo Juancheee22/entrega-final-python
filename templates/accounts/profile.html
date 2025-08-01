@@ -1,0 +1,6 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Perfil</h2>
+<p>{{ user.username }}</p>
+<a href='{% url 'profile_edit' %}'>Editar perfil</a>
+{% endblock %}
